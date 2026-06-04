@@ -178,3 +178,9 @@ Trường Đại Học Đại Nam
 # 📄 Giấy phép
 
 Dự án được phát triển phục vụ mục đích học tập, nghiên cứu và ứng dụng công nghệ Blockchain trong lĩnh vực quản lý tài sản và giao dịch phi tập trung.
+
+## Poster Đề Tài
+
+## 📌 Poster Đề Tài
+
+![Poster](poster.png)
